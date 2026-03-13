@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="login.html" />
+  </head>
+
+  <body>
+    <div class="liquid-bg"></div>
+
+    <div class="card">
+      <h1>Đăng ký</h1>
+
+      <form action="register_action.php" method="POST">
+        <input
+          type="text"
+          name="username"
+          placeholder="Tên đăng nhập"
+          required
+        />
+        <input type="email" name="email" placeholder="Email" required />
+        <input
+          type="password"
+          name="password"
+          placeholder="Mật khẩu"
+          required
+        />
+        <input
+          type="password"
+          name="confirm_password"
+          placeholder="Xác nhận mật khẩu"
+          required
+        />
+        <button type="submit" class="btn-login">Tạo tài khoản</button>
+      </form>
+
+      <p class="register-link">
+        Đã có tài khoản? <a href="login.html">Đăng nhập ngay</a>
+      </p>
+    </div>
+  </body>
+</html>

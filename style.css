@@ -1,0 +1,215 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  overflow: hidden;
+}
+
+/* liquid background */
+.liquid-bg {
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle at 30% 30%, #f5f5dc, red);
+  filter: blur(120px);
+  animation: move 12s infinite alternate;
+}
+
+@keyframes move {
+  0% {
+    transform: translate(-100px, -100px);
+  }
+  100% {
+    transform: translate(100px, 100px);
+  }
+}
+
+/* card */
+.card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px);
+  padding: 45px;
+  width: 340px; /* Tăng nhẹ chiều rộng để nút Google hiển thị đẹp hơn */
+  border-radius: 18px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+/* title */
+h1 {
+  color: white;
+  margin-bottom: 30px;
+  font-size: 38px;
+  letter-spacing: 2px;
+}
+
+/* inputs */
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* button chung */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Nút Login chính */
+
+.btn-login {
+  margin-top: 15px;
+  background: linear-gradient(135deg, beige, red);
+  color: white;
+}
+
+.btn-login:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Sửa màu bóng đổ cho hợp tone */
+}
+
+/* Dải phân cách "hoặc" */
+.divider {
+  color: rgba(255, 255, 255, 0.7);
+  margin: 20px 0;
+  font-size: 14px;
+  position: relative;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 32%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.divider::before {
+  left: 0;
+}
+.divider::after {
+  right: 0;
+}
+
+/* Nút Google */
+.btn-google {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Nút Google và Facebook */
+.btn-google,
+.btn-facebook {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Thêm khoảng cách cho nút Facebook nằm dưới */
+.btn-facebook {
+  margin-top: 12px;
+}
+
+/* Hiệu ứng trỏ chuột dùng chung cho cả 2 nút */
+.btn-google:hover,
+.btn-facebook:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.google-icon,
+.facebook-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Link đăng ký */
+.register-link {
+  margin-top: 25px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+.register-link a {
+  color: #f5f5dc; /* Tone màu beige hợp với background của bạn */
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.register-link a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.btn-google:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+}
+.facebook-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Link đăng ký */
+.register-link {
+  margin-top: 25px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+.register-link a {
+  color: #f5f5dc; /* Tone màu beige hợp với background của bạn */
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.register-link a:hover {
+  color: white;
+  text-decoration: underline;
+}
